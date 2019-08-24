@@ -1,6 +1,6 @@
 * Introduction to XML
   * Element in XML message
-  * Attributes in XML elements:
+  * Elements contains :
     * text
     * attributes
     * other elements
