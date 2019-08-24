@@ -5,6 +5,18 @@
   * SAX Parser
   * Groovy Xmlslurper
 
+#### Sample XML
+
+```
+<book>
+    <name>Rajendra Prasad</name>
+    <city>Bangalore</name>
+    <pincode>560001</ISBN>
+</book>
+
+```
+
+
 
 References:
 * http://tutorials.jenkov.com/java-xml/dom.html
