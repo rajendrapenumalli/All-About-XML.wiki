@@ -10,8 +10,8 @@
 ```
 <book>
     <name>Rajendra Prasad</name>
-    <city>Bangalore</name>
-    <pincode>560001</ISBN>
+    <city>Bangalore</city>
+    <pincode>560001</pincode>
 </book>
 
 ```
