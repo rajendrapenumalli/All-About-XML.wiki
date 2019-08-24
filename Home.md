@@ -10,7 +10,10 @@
   * DOM Parser – Writing into an XML file and Parsing an XML file
   * SAX Parser
   * Groovy Xmlslurper
-
+* XML Schema
+* XSLT
+* XPATH
+ 
 #### Sample XML-1: 
 
 ```
