@@ -5,3 +5,6 @@
   * SAX Parser
   * Groovy Xmlslurper
 
+
+References:
+* http://tutorials.jenkov.com/java-xml/dom.html
